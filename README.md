@@ -41,10 +41,3 @@ I'm a **Systems Analysis & Development** and **Information Systems Management** 
   <a href="https://www.instagram.com/lucascarvalho7th"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=C77DFF" /></a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucascarvalho7th/lucascarvalho7th/github-breakout/images/breakout-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucascarvalho7th/lucascarvalho7th/github-breakout/images/breakout-light.svg" />
-    <img alt="Breakout game made from my contributions graph" src="https://raw.githubusercontent.com/lucascarvalho7th/lucascarvalho7th/github-breakout/images/breakout-light.svg" />
-  </picture>
-</p>
