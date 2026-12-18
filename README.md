@@ -5,7 +5,7 @@
 
 ## 🇧🇷 Sobre mim
 
-Sou tecnólogo em **Análise e Desenvolvimento de Sistemas** e em **Gestão de Sistemas de Informação**, com experiência em suporte técnico. Hoje meu foco é usar **inteligência artificial e automação** para eliminar tarefas repetitivas e fazer sistemas conversarem entre si.
+Sou tecnólogo em **Análise e Desenvolvimento de Sistemas** e em **Gestão de Sistemas de Informação**. Hoje meu foco é usar **inteligência artificial e automação** para eliminar tarefas repetitivas e fazer sistemas conversarem entre si.
 
 - ⚙️ Construo fluxos de automação com **n8n**
 - 🤖 Uso o **Claude** (e outros LLMs) para criar assistentes e agentes que resolvem problemas reais do dia a dia
