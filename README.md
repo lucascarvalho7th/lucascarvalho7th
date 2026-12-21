@@ -7,7 +7,7 @@
 
 Sou tecnólogo em **Análise e Desenvolvimento de Sistemas** e em **Gestão de Sistemas de Informação**, com experiência em suporte técnico. Hoje trabalho colocando **inteligência artificial em produção**: sistemas que rodam todo dia na rotina de uma empresa, com segurança e cuidado com dados (LGPD).
 
-## Destaque: Sistema Contábil Fullin
+## Destaque: Sistema Contábil
 
 Criei, do zero e sozinho, o sistema interno de um escritório de contabilidade:
 
@@ -16,7 +16,7 @@ Criei, do zero e sozinho, o sistema interno de um escritório de contabilidade:
 - 🖥️ **Agente no servidor** do escritório, que executa as ações pedidas pelo painel
 - 🤖 **Robôs** que atualizam sistemas e coletam dados sozinhos, todos os dias
 
-**Engenharia com IA:** o sistema foi desenvolvido com agentes de IA (Claude Code), dentro de travas automáticas que eu mesmo configurei: elas bloqueiam vazamento de segredos, dados reais de clientes e publicação sem revisão.
+**Engenharia com IA:** o sistema foi desenvolvido com agentes de IA, dentro de travas automáticas que eu mesmo configurei: elas bloqueiam vazamento de segredos, dados reais de clientes e publicação sem revisão.
 
 ## Outros projetos
 
