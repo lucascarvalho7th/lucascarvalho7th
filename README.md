@@ -5,12 +5,12 @@
 
 ## 🇧🇷 Sobre mim
 
-Sou tecnólogo em **Análise e Desenvolvimento de Sistemas** e em **Gestão de Sistemas de Informação**. Hoje meu foco é usar **inteligência artificial e automação** para eliminar tarefas repetitivas e fazer sistemas conversarem entre si.
+Sou tecnólogo em **Análise e Desenvolvimento de Sistemas** e em **Gestão de Sistemas de Informação**, com experiência em suporte técnico. Hoje meu foco é usar **inteligência artificial e automação** para eliminar tarefas repetitivas e fazer sistemas conversarem entre si.
 
 - ⚙️ Construo fluxos de automação com **n8n**
 - 🤖 Uso o **Claude** (e outros LLMs) para criar assistentes e agentes que resolvem problemas reais do dia a dia
 - 🔗 Integro sistemas, APIs e planilhas para simplificar rotinas de equipes
-- 🌱 Estudando agora: agentes de IA, MCP e automações mais inteligentes
+- 🌱 Estudando no momento: agentes de IA, MCP e automações mais inteligentes
 
 ## 🇺🇸 About me
 
@@ -33,7 +33,7 @@ I'm a **Systems Analysis & Development** and **Information Systems Management** 
 
 ---
 
-<p align="center"><b>Contact me · Fale comigo</b></p>
+<p align="center"><b>Fale comigo · Contact me</b></p>
 
 <p align="center">
   <a href="mailto:comerciallucascarvalho@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&logo=gmail&logoColor=C77DFF" /></a>
