@@ -9,7 +9,7 @@ Sou tecnólogo em **Análise e Desenvolvimento de Sistemas** e em **Gestão de S
 
 ## Destaque: Sistema Contábil
 
-Criei, do zero e sozinho, o sistema interno de um escritório de contabilidade:
+Criei, do zero, o sistema interno de um escritório de contabilidade:
 
 - 🌐 **Site interno** com login por pessoa e autenticação em duas etapas (2FA)
 - 📊 **Painel fiscal** que reúne notas fiscais, obrigações federais, pendências e a visão de cada empresa
